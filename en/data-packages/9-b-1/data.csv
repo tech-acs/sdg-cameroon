@@ -1,0 +1,8 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2000,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,120,ISIC3_D,PT,2025-02-27T00:00:00,2008,Output used as a substitue for missing value added,1.81
+2001,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,120,ISIC3_D,PT,2025-02-27T00:00:00,2008,Output used as a substitue for missing value added,3.33
+2002,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,120,ISIC3_D,PT,2025-02-27T00:00:00,2008,Output used as a substitue for missing value added,11.01
+2006,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,120,ISIC3_D,PT,2025-02-27T00:00:00,2008,Output used as a substitue for missing value added,1.16
+2007,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,120,ISIC3_D,PT,2025-02-27T00:00:00,2008,Output used as a substitue for missing value added,1.16
+2008,A,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,120,ISIC3_D,PT,2025-02-27T00:00:00,2008,Output used as a substitue for missing value added,5.13
+2017,B,0,UNIDO INDSTAT Database. Available at https://stat.unido.org,NV_IND_TECH,120,ISIC4_C,PT,2025-02-27T00:00:00,2017,,3.21

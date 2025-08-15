@@ -1,0 +1,6 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,URBANISATION,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2014,A,0,"National Statistical Office - GPS-SHaSa modules attached to  a Living Standards Survey (ecaM 4),  SAMPLE SIZE: 5,044 adults (sample representative of the national population)",VC_VOV_GDSD,120,None,None,PT,2025-05-07T00:00:00,2014,60.1
+2014,A,0,"National Statistical Office - GPS-SHaSa modules attached to  a Living Standards Survey (ecaM 4),  SAMPLE SIZE: 5,044 adults (sample representative of the national population)",VC_VOV_GDSD,120,None,R,PT,2025-05-07T00:00:00,2014,55.8
+2014,A,0,"National Statistical Office - GPS-SHaSa modules attached to  a Living Standards Survey (ecaM 4),  SAMPLE SIZE: 5,044 adults (sample representative of the national population)",VC_VOV_GDSD,120,None,U,PT,2025-05-07T00:00:00,2014,65.4
+2014,A,0,"National Statistical Office - GPS-SHaSa modules attached to  a Living Standards Survey (ecaM 4),  SAMPLE SIZE: 5,044 adults (sample representative of the national population)",VC_VOV_GDSD,120,F,None,PT,2025-05-07T00:00:00,2014,59.9
+2014,A,0,"National Statistical Office - GPS-SHaSa modules attached to  a Living Standards Survey (ecaM 4),  SAMPLE SIZE: 5,044 adults (sample representative of the national population)",VC_VOV_GDSD,120,M,None,PT,2025-05-07T00:00:00,2014,60.3

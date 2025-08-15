@@ -1,0 +1,11 @@
+Year,OBS_STATUS,UNIT_MULT,BASE_PER,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2022,A,0,2017,Does not include local expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,120,None,CON_PPP_USD,2025-03-05T00:00:00,2024,0.32414
+2024,A,0,2017,Does not include local expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,120,None,CON_PPP_USD,2025-03-05T00:00:00,2024,1.52643
+2022,A,0,2017,Partial data; Does not include private expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,120,LG_LOCAL,CON_PPP_USD,2025-03-05T00:00:00,2024,0.06222
+2024,A,0,2017,Partial data; Does not include private expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,120,LG_LOCAL,CON_PPP_USD,2025-03-05T00:00:00,2024,0.31453
+2022,A,0,2017,Partial data; Does not include local expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,120,LG_NAT,CON_PPP_USD,2025-03-05T00:00:00,2024,0.26193
+2024,A,0,2017,Partial data; Does not include local expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,120,LG_NAT,CON_PPP_USD,2025-03-05T00:00:00,2024,1.09925
+2024,A,0,2017,,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PB,120,LG_REG,CON_PPP_USD,2025-03-05T00:00:00,2024,0.11265
+2024,A,0,2017,Does not include private expenditure on cultural heritage;Does not include local expenditure on natural heritage,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PBPV,120,None,CON_PPP_USD,2025-03-05T00:00:00,2024,2.76633
+2024,A,0,2017,,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_CULNAT_PV,120,None,CON_PPP_USD,2025-03-05T00:00:00,2024,1.24
+2024,A,0,2017,,UNESCO Institute for Statistics.  Data extracted on 25 February 2025.,GB_XPD_NAT_PBPV,120,None,CON_PPP_USD,2025-03-05T00:00:00,2024,1.27024

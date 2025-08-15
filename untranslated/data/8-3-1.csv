@@ -1,0 +1,19 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2007,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Household Survey,SL_ISV_IFEM,120,None,Y_GE15,None,PT,2025-03-15T00:00:00,2014,90.98
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Household Survey,SL_ISV_IFEM,120,None,Y_GE15,None,PT,2025-03-15T00:00:00,2014,87.1
+2007,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Household Survey,SL_ISV_IFEM,120,None,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2014,99.26
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Household Survey,SL_ISV_IFEM,120,None,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2014,98.46
+2007,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Household Survey,SL_ISV_IFEM,120,None,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2014,79.21
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Household Survey,SL_ISV_IFEM,120,None,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2014,76.8
+2007,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Household Survey,SL_ISV_IFEM,120,F,Y_GE15,None,PT,2025-03-15T00:00:00,2014,95.16
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Household Survey,SL_ISV_IFEM,120,F,Y_GE15,None,PT,2025-03-15T00:00:00,2014,91.67
+2007,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Household Survey,SL_ISV_IFEM,120,F,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2014,99.75
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Household Survey,SL_ISV_IFEM,120,F,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2014,99.24
+2007,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Household Survey,SL_ISV_IFEM,120,F,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2014,86.62
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Household Survey,SL_ISV_IFEM,120,F,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2014,83.1
+2007,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Household Survey,SL_ISV_IFEM,120,M,Y_GE15,None,PT,2025-03-15T00:00:00,2014,86.88
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Household Survey,SL_ISV_IFEM,120,M,Y_GE15,None,PT,2025-03-15T00:00:00,2014,82.78
+2007,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Household Survey,SL_ISV_IFEM,120,M,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2014,98.67
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Household Survey,SL_ISV_IFEM,120,M,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2014,97.53
+2007,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Household Survey,SL_ISV_IFEM,120,M,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2014,73.87
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,HS - Household Survey,SL_ISV_IFEM,120,M,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2014,71.96

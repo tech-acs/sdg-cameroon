@@ -1,0 +1,137 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,BASE_PER,COMMENT_OBS,Value
+2006,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_COLLR,120,None,PT,2025-03-21T00:00:00,2009,,,0.72846
+2007,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_COLLR,120,None,PT,2025-03-21T00:00:00,2009,,,1.08371
+2008,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_COLLR,120,None,PT,2025-03-21T00:00:00,2009,,,0.30604
+2009,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_COLLR,120,None,PT,2025-03-21T00:00:00,2009,,,0.36575
+2004,A,0,UNEP / WESR,EN_HAZ_GENGDP,120,None,KG_PER_CON_USD,2025-03-21T00:00:00,2009,2015,,0.00027
+2005,A,0,UNEP / WESR,EN_HAZ_GENGDP,120,None,KG_PER_CON_USD,2025-03-21T00:00:00,2009,2015,,0.00044
+2006,A,0,UNEP / WESR,EN_HAZ_GENGDP,120,None,KG_PER_CON_USD,2025-03-21T00:00:00,2009,2015,,0.00045
+2007,A,0,UNEP / WESR,EN_HAZ_GENGDP,120,None,KG_PER_CON_USD,2025-03-21T00:00:00,2009,2015,,0.00036
+2008,A,0,UNEP / WESR,EN_HAZ_GENGDP,120,None,KG_PER_CON_USD,2025-03-21T00:00:00,2009,2015,,0.00039
+2009,A,0,UNEP / WESR,EN_HAZ_GENGDP,120,None,KG_PER_CON_USD,2025-03-21T00:00:00,2009,2015,,0.00035
+2004,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_GENV,120,None,T,2025-03-21T00:00:00,2009,,,5785.5
+2005,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_GENV,120,None,T,2025-03-21T00:00:00,2009,,,9429.7998
+2006,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_GENV,120,None,T,2025-03-21T00:00:00,2009,,,10193.90039
+2007,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_GENV,120,None,T,2025-03-21T00:00:00,2009,,,8376.09961
+2008,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_GENV,120,None,T,2025-03-21T00:00:00,2009,,,9283.2998
+2009,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_GENV,120,None,T,2025-03-21T00:00:00,2009,,,8716.59961
+2004,A,0,UNEP / WESR,EN_HAZ_PCAP,120,None,KG,2025-03-21T00:00:00,2009,,,0.34418
+2005,A,0,UNEP / WESR,EN_HAZ_PCAP,120,None,KG,2025-03-21T00:00:00,2009,,,0.54586
+2006,A,0,UNEP / WESR,EN_HAZ_PCAP,120,None,KG,2025-03-21T00:00:00,2009,,,0.57426
+2007,A,0,UNEP / WESR,EN_HAZ_PCAP,120,None,KG,2025-03-21T00:00:00,2009,,,0.45892
+2008,A,0,UNEP / WESR,EN_HAZ_PCAP,120,None,KG,2025-03-21T00:00:00,2009,,,0.4944
+2009,A,0,UNEP / WESR,EN_HAZ_PCAP,120,None,KG,2025-03-21T00:00:00,2009,,,0.45119
+2004,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TREATV,120,WT_INCINRT,T,2025-03-21T00:00:00,2009,,,202.2
+2005,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TREATV,120,WT_INCINRT,T,2025-03-21T00:00:00,2009,,,369.5
+2006,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TREATV,120,WT_INCINRT,T,2025-03-21T00:00:00,2009,,,311.10001
+2007,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TREATV,120,WT_INCINRT,T,2025-03-21T00:00:00,2009,,,299.79999
+2008,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TREATV,120,WT_INCINRT,T,2025-03-21T00:00:00,2009,,,355.0
+2009,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TREATV,120,WT_INCINRT,T,2025-03-21T00:00:00,2009,,,1148.19995
+2004,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TREATV,120,WT_LANDFIL,T,2025-03-21T00:00:00,2009,,,5307.0
+2005,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TREATV,120,WT_LANDFIL,T,2025-03-21T00:00:00,2009,,,9046.0
+2006,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TREATV,120,WT_LANDFIL,T,2025-03-21T00:00:00,2009,,,9675.0
+2007,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TREATV,120,WT_LANDFIL,T,2025-03-21T00:00:00,2009,,,7492.0
+2008,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TREATV,120,WT_LANDFIL,T,2025-03-21T00:00:00,2009,,,8663.0
+2009,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TREATV,120,WT_LANDFIL,T,2025-03-21T00:00:00,2009,,,7133.0
+2004,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TREATV,120,WT_RECYCL,T,2025-03-21T00:00:00,2009,,,206.3
+2005,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TREATV,120,WT_RECYCL,T,2025-03-21T00:00:00,2009,,,14.3
+2006,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TREATV,120,WT_RECYCL,T,2025-03-21T00:00:00,2009,,,357.79999
+2007,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TREATV,120,WT_RECYCL,T,2025-03-21T00:00:00,2009,,,410.79999
+2008,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TREATV,120,WT_RECYCL,T,2025-03-21T00:00:00,2009,,,365.29999
+2009,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TREATV,120,WT_RECYCL,T,2025-03-21T00:00:00,2009,,,434.39999
+2004,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TRTDISR,120,None,PT,2025-03-21T00:00:00,2009,,,98.79008
+2005,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TRTDISR,120,None,PT,2025-03-21T00:00:00,2009,,,100.0
+2006,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TRTDISR,120,None,PT,2025-03-21T00:00:00,2009,,,101.47147
+2007,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TRTDISR,120,None,PT,2025-03-21T00:00:00,2009,,,99.0449
+2008,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TRTDISR,120,None,PT,2025-03-21T00:00:00,2009,,,101.0772
+2009,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TRTDISR,120,None,PT,2025-03-21T00:00:00,2009,,,100.0
+2004,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TRTDISV,120,None,T,2025-03-21T00:00:00,2009,,,5715.5
+2005,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TRTDISV,120,None,T,2025-03-21T00:00:00,2009,,,9429.7998
+2006,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TRTDISV,120,None,T,2025-03-21T00:00:00,2009,,,10343.90039
+2007,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TRTDISV,120,None,T,2025-03-21T00:00:00,2009,,,8296.09961
+2008,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TRTDISV,120,None,T,2025-03-21T00:00:00,2009,,,9383.2998
+2009,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_HAZ_TRTDISV,120,None,T,2025-03-21T00:00:00,2009,,,8716.59961
+2006,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_COLLV,120,None,T,2025-03-21T00:00:00,2009,,,3688732.91
+2007,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_COLLV,120,None,T,2025-03-21T00:00:00,2009,,,3707740.967
+2008,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_COLLV,120,None,T,2025-03-21T00:00:00,2009,,,6489079.102
+2009,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_COLLV,120,None,T,2025-03-21T00:00:00,2009,,,7249176.758
+2006,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_TREATR,120,WT_LANDFIL,PT,2025-03-21T00:00:00,2009,,,99.27154
+2007,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_TREATR,120,WT_LANDFIL,PT,2025-03-21T00:00:00,2009,,,98.9163
+2008,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_TREATR,120,WT_LANDFIL,PT,2025-03-21T00:00:00,2009,,,99.69396
+2009,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_TREATR,120,WT_LANDFIL,PT,2025-03-21T00:00:00,2009,,,99.63425
+2006,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_TREATR,120,WT_OTHERWM,PT,2025-03-21T00:00:00,2009,,,92.16523
+2007,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_TREATR,120,WT_OTHERWM,PT,2025-03-21T00:00:00,2009,,,91.54952
+2008,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_TREATR,120,WT_OTHERWM,PT,2025-03-21T00:00:00,2009,,,94.29811
+2009,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_TREATR,120,WT_OTHERWM,PT,2025-03-21T00:00:00,2009,,,94.42978
+2006,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_TREATV,120,WT_LANDFIL,T,2025-03-21T00:00:00,2009,,,3661862.061
+2007,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_TREATV,120,WT_LANDFIL,T,2025-03-21T00:00:00,2009,,,3667560.059
+2008,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_TREATV,120,WT_LANDFIL,T,2025-03-21T00:00:00,2009,,,6469220.215
+2009,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_TREATV,120,WT_LANDFIL,T,2025-03-21T00:00:00,2009,,,7222663.086
+2006,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_TREATV,120,WT_LANDFILCTL,T,2025-03-21T00:00:00,2009,,,3399729.004
+2007,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_TREATV,120,WT_LANDFILCTL,T,2025-03-21T00:00:00,2009,,,3394418.945
+2008,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_TREATV,120,WT_LANDFILCTL,T,2025-03-21T00:00:00,2009,,,6119079.102
+2009,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_MWT_TREATV,120,WT_LANDFILCTL,T,2025-03-21T00:00:00,2009,,,6845381.836
+2006,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_TWT_GENV,120,None,T,2025-03-21T00:00:00,2009,,Data refer to waste collected.,4241499.023
+2007,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_TWT_GENV,120,None,T,2025-03-21T00:00:00,2009,,Data refer to waste collected.,4256558.105
+2008,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_TWT_GENV,120,None,T,2025-03-21T00:00:00,2009,,Data refer to waste collected.,7037283.203
+2009,A,0,"Ministere des Affaires Economiques,
+de la Programmation et de l'Amenagement Territorial",EN_TWT_GENV,120,None,T,2025-03-21T00:00:00,2009,,Data refer to waste collected.,7932089.844

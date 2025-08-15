@@ -1,0 +1,9 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+1996,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Cameroon - Quatrieme Enquete Camerounaise Aupres des Menages 2014,SH_XPD_EARN10,120,PT,2024-12-03T00:00:00,2014,23.82
+2001,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Cameroon - Quatrieme Enquete Camerounaise Aupres des Menages 2014,SH_XPD_EARN10,120,PT,2024-12-03T00:00:00,2014,20.58
+2007,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Cameroon - Quatrieme Enquete Camerounaise Aupres des Menages 2014,SH_XPD_EARN10,120,PT,2024-12-03T00:00:00,2014,8.01
+2014,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Cameroon - Quatrieme Enquete Camerounaise Aupres des Menages 2014,SH_XPD_EARN10,120,PT,2024-12-03T00:00:00,2014,10.71
+1996,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Cameroon - Quatrieme Enquete Camerounaise Aupres des Menages 2014,SH_XPD_EARN25,120,PT,2024-12-03T00:00:00,2014,5.73
+2001,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Cameroon - Quatrieme Enquete Camerounaise Aupres des Menages 2014,SH_XPD_EARN25,120,PT,2024-12-03T00:00:00,2014,3.34
+2007,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Cameroon - Quatrieme Enquete Camerounaise Aupres des Menages 2014,SH_XPD_EARN25,120,PT,2024-12-03T00:00:00,2014,0.76
+2014,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Cameroon - Quatrieme Enquete Camerounaise Aupres des Menages 2014,SH_XPD_EARN25,120,PT,2024-12-03T00:00:00,2014,1.78

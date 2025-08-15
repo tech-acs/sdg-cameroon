@@ -1,0 +1,61 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,DISABILITY_STATUS,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2001,A,0,HS - Household Survey,SL_TLF_UEM,120,None,Y_GE15,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,7.46
+2005,A,0,HS - Household Survey,SL_TLF_UEM,120,None,Y_GE15,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,4.4
+2007,A,0,HS - Household Survey,SL_TLF_UEM,120,None,Y_GE15,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,3.06
+2010,A,0,HS - Household Survey,SL_TLF_UEM,120,None,Y_GE15,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,4.11
+2014,A,0,HS - Household Survey,SL_TLF_UEM,120,None,Y_GE15,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,3.53
+2021,A,0,HS - Household Survey,SL_TLF_UEM,120,None,Y_GE15,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,3.27
+2007,A,0,HS - Household Survey,SL_TLF_UEM,120,None,Y_GE25,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,2.42
+2010,A,0,HS - Household Survey,SL_TLF_UEM,120,None,Y_GE25,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,3.32
+2014,A,0,HS - Household Survey,SL_TLF_UEM,120,None,Y_GE25,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,2.75
+2021,A,0,HS - Household Survey,SL_TLF_UEM,120,None,Y_GE25,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,2.63
+2007,A,0,HS - Household Survey,SL_TLF_UEM,120,None,Y15T24,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,4.59
+2010,A,0,HS - Household Survey,SL_TLF_UEM,120,None,Y15T24,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,6.38
+2014,A,0,HS - Household Survey,SL_TLF_UEM,120,None,Y15T24,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,6.29
+2021,A,0,HS - Household Survey,SL_TLF_UEM,120,None,Y15T24,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,6.43
+2001,A,0,HS - Household Survey,SL_TLF_UEM,120,F,Y_GE15,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,6.7
+2005,A,0,HS - Household Survey,SL_TLF_UEM,120,F,Y_GE15,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,4.6
+2007,A,0,HS - Household Survey,SL_TLF_UEM,120,F,Y_GE15,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,3.49
+2010,A,0,HS - Household Survey,SL_TLF_UEM,120,F,Y_GE15,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,4.88
+2014,A,0,HS - Household Survey,SL_TLF_UEM,120,F,Y_GE15,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,4.03
+2021,A,0,HS - Household Survey,SL_TLF_UEM,120,F,Y_GE15,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,4.13
+2007,A,0,HS - Household Survey,SL_TLF_UEM,120,F,Y_GE25,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,2.83
+2010,A,0,HS - Household Survey,SL_TLF_UEM,120,F,Y_GE25,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,3.92
+2014,A,0,HS - Household Survey,SL_TLF_UEM,120,F,Y_GE25,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,3.26
+2021,A,0,HS - Household Survey,SL_TLF_UEM,120,F,Y_GE25,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,3.4
+2007,A,0,HS - Household Survey,SL_TLF_UEM,120,F,Y15T24,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,4.99
+2010,A,0,HS - Household Survey,SL_TLF_UEM,120,F,Y15T24,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,7.46
+2014,A,0,HS - Household Survey,SL_TLF_UEM,120,F,Y15T24,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,6.81
+2021,A,0,HS - Household Survey,SL_TLF_UEM,120,F,Y15T24,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,7.86
+2001,A,0,HS - Household Survey,SL_TLF_UEM,120,M,Y_GE15,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,8.18
+2005,A,0,HS - Household Survey,SL_TLF_UEM,120,M,Y_GE15,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,4.2
+2007,A,0,HS - Household Survey,SL_TLF_UEM,120,M,Y_GE15,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,2.63
+2010,A,0,HS - Household Survey,SL_TLF_UEM,120,M,Y_GE15,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,3.4
+2014,A,0,HS - Household Survey,SL_TLF_UEM,120,M,Y_GE15,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,3.06
+2021,A,0,HS - Household Survey,SL_TLF_UEM,120,M,Y_GE15,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,2.48
+2007,A,0,HS - Household Survey,SL_TLF_UEM,120,M,Y_GE25,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,2.01
+2010,A,0,HS - Household Survey,SL_TLF_UEM,120,M,Y_GE25,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,2.77
+2014,A,0,HS - Household Survey,SL_TLF_UEM,120,M,Y_GE25,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,2.26
+2021,A,0,HS - Household Survey,SL_TLF_UEM,120,M,Y_GE25,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,1.9
+2007,A,0,HS - Household Survey,SL_TLF_UEM,120,M,Y15T24,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,4.18
+2010,A,0,HS - Household Survey,SL_TLF_UEM,120,M,Y15T24,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,5.28
+2014,A,0,HS - Household Survey,SL_TLF_UEM,120,M,Y15T24,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,5.81
+2021,A,0,HS - Household Survey,SL_TLF_UEM,120,M,Y15T24,None,PT,2025-03-15T00:00:00,2021,Repository: ILO-STATISTICS - Micro data processing,5.18
+2007,A,0,HS - Household Survey,SL_TLF_UEMDIS,120,None,Y_GE15,None,PT,2025-03-15T00:00:00,2014,Data reference period: Fourth quarter | Age coverage - minimum age: 10 years old,3.06
+2014,A,0,HS - Household Survey,SL_TLF_UEMDIS,120,None,Y_GE15,None,PT,2025-03-15T00:00:00,2014,Data reference period: Fourth quarter | Age coverage - minimum age: 10 years old,4.32
+2007,A,0,HS - Household Survey,SL_TLF_UEMDIS,120,None,Y_GE15,PD,PT,2025-03-15T00:00:00,2014,Data reference period: Fourth quarter | Age coverage - minimum age: 10 years old,3.03
+2014,A,0,HS - Household Survey,SL_TLF_UEMDIS,120,None,Y_GE15,PD,PT,2025-03-15T00:00:00,2014,Data reference period: Fourth quarter | Age coverage - minimum age: 10 years old,6.68
+2007,A,0,HS - Household Survey,SL_TLF_UEMDIS,120,None,Y_GE15,PWD,PT,2025-03-15T00:00:00,2014,Data reference period: Fourth quarter | Age coverage - minimum age: 10 years old,3.06
+2014,A,0,HS - Household Survey,SL_TLF_UEMDIS,120,None,Y_GE15,PWD,PT,2025-03-15T00:00:00,2014,Data reference period: Fourth quarter | Age coverage - minimum age: 10 years old,4.2
+2007,A,0,HS - Household Survey,SL_TLF_UEMDIS,120,F,Y_GE15,None,PT,2025-03-15T00:00:00,2014,Data reference period: Fourth quarter | Age coverage - minimum age: 10 years old,3.49
+2014,A,0,HS - Household Survey,SL_TLF_UEMDIS,120,F,Y_GE15,None,PT,2025-03-15T00:00:00,2014,Data reference period: Fourth quarter | Age coverage - minimum age: 10 years old,5.33
+2007,A,0,HS - Household Survey,SL_TLF_UEMDIS,120,F,Y_GE15,PD,PT,2025-03-15T00:00:00,2014,Data reference period: Fourth quarter | Age coverage - minimum age: 10 years old,3.76
+2014,A,0,HS - Household Survey,SL_TLF_UEMDIS,120,F,Y_GE15,PD,PT,2025-03-15T00:00:00,2014,Data reference period: Fourth quarter | Age coverage - minimum age: 10 years old,8.62
+2007,A,0,HS - Household Survey,SL_TLF_UEMDIS,120,F,Y_GE15,PWD,PT,2025-03-15T00:00:00,2014,Data reference period: Fourth quarter | Age coverage - minimum age: 10 years old,3.48
+2014,A,0,HS - Household Survey,SL_TLF_UEMDIS,120,F,Y_GE15,PWD,PT,2025-03-15T00:00:00,2014,Data reference period: Fourth quarter | Age coverage - minimum age: 10 years old,5.17
+2007,A,0,HS - Household Survey,SL_TLF_UEMDIS,120,M,Y_GE15,None,PT,2025-03-15T00:00:00,2014,Data reference period: Fourth quarter | Age coverage - minimum age: 10 years old,2.63
+2014,A,0,HS - Household Survey,SL_TLF_UEMDIS,120,M,Y_GE15,None,PT,2025-03-15T00:00:00,2014,Data reference period: Fourth quarter | Age coverage - minimum age: 10 years old,3.49
+2007,A,0,HS - Household Survey,SL_TLF_UEMDIS,120,M,Y_GE15,PD,PT,2025-03-15T00:00:00,2014,Data reference period: Fourth quarter | Age coverage - minimum age: 10 years old,2.47
+2014,A,0,HS - Household Survey,SL_TLF_UEMDIS,120,M,Y_GE15,PD,PT,2025-03-15T00:00:00,2014,Data reference period: Fourth quarter | Age coverage - minimum age: 10 years old,5.14
+2007,A,0,HS - Household Survey,SL_TLF_UEMDIS,120,M,Y_GE15,PWD,PT,2025-03-15T00:00:00,2014,Data reference period: Fourth quarter | Age coverage - minimum age: 10 years old,2.64
+2014,A,0,HS - Household Survey,SL_TLF_UEMDIS,120,M,Y_GE15,PWD,PT,2025-03-15T00:00:00,2014,Data reference period: Fourth quarter | Age coverage - minimum age: 10 years old,3.41

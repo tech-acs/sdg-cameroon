@@ -1,0 +1,81 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2005,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.00118
+2006,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.0024
+2007,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.00355
+2008,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.00463
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.00471
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.03027
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.05295
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.06654
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.07896
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.0763
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,None,PER_100_POP,2025-03-03T00:00:00,2022,,0.08982
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,None,PER_100_POP,2025-03-03T00:00:00,2022,,1.55529
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,None,PER_100_POP,2025-03-03T00:00:00,2022,,1.58467
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,None,PER_100_POP,2025-03-03T00:00:00,2022,,1.59561
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,None,PER_100_POP,2025-03-03T00:00:00,2022,,1.57189
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,None,PER_100_POP,2025-03-03T00:00:00,2022,,2.75682
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,None,PER_100_POP,2025-03-03T00:00:00,2022,,2.23385
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,None,PER_100_POP,2025-03-03T00:00:00,2022,,2.12862
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.19602
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.07647
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.07251
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.08624
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.13977
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,2.06594
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,2.01103
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00265
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.35928
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.39247
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.36342
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,1.281
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,2.13814
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.11662
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.11759
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.04501
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.11572
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.15968
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.20465
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.47891
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.05129
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,120,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2022,,0.05417
+2005,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,None,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL: Abonnement internet fixe (filaire) + Abonnement internet sans fil fixe   soit 555 704 + 47 462,202.0
+2006,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,None,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL: Abonnement internet fixe (filaire) + Abonnement internet sans fil fixe   soit 555 704 + 47 462,421.0
+2007,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,None,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL: Abonnement internet fixe (filaire) + Abonnement internet sans fil fixe   soit 555 704 + 47 462,640.0
+2008,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,None,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL: Abonnement internet fixe (filaire) + Abonnement internet sans fil fixe   soit 555 704 + 47 462,860.0
+2009,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,None,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL: Abonnement internet fixe (filaire) + Abonnement internet sans fil fixe   soit 555 704 + 47 462,900.0
+2010,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,None,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL: Abonnement internet fixe (filaire) + Abonnement internet sans fil fixe   soit 555 704 + 47 462,5954.0
+2011,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,None,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL: Abonnement internet fixe (filaire) + Abonnement internet sans fil fixe   soit 555 704 + 47 462,10713.0
+2012,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,None,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL: Abonnement internet fixe (filaire) + Abonnement internet sans fil fixe   soit 555 704 + 47 462,13846.0
+2013,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,None,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL: Abonnement internet fixe (filaire) + Abonnement internet sans fil fixe   soit 555 704 + 47 462,16900.0
+2014,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,None,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL: Abonnement internet fixe (filaire) + Abonnement internet sans fil fixe   soit 555 704 + 47 462,16831.0
+2015,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,None,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL: Abonnement internet fixe (filaire) + Abonnement internet sans fil fixe   soit 555 704 + 47 462,20447.0
+2016,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,None,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL: Abonnement internet fixe (filaire) + Abonnement internet sans fil fixe   soit 555 704 + 47 462,364781.0
+2017,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,None,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL: Abonnement internet fixe (filaire) + Abonnement internet sans fil fixe   soit 555 704 + 47 462,382358.0
+2018,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,None,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL: Abonnement internet fixe (filaire) + Abonnement internet sans fil fixe   soit 555 704 + 47 462,395813.0
+2019,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,None,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL: Abonnement internet fixe (filaire) + Abonnement internet sans fil fixe   soit 555 704 + 47 462,400929.0
+2020,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,None,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL: Abonnement internet fixe (filaire) + Abonnement internet sans fil fixe   soit 555 704 + 47 462,722579.0
+2021,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,None,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL: Abonnement internet fixe (filaire) + Abonnement internet sans fil fixe   soit 555 704 + 47 462,601258.0
+2022,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,None,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL: Abonnement internet fixe (filaire) + Abonnement internet sans fil fixe   soit 555 704 + 47 462,588198.0
+2016,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Source CAMTEL il s'agit des abonnements sans fil fixe,45974.0
+2017,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Source CAMTEL il s'agit des abonnements sans fil fixe,18452.0
+2018,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Source CAMTEL il s'agit des abonnements sans fil fixe,17987.0
+2019,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Source CAMTEL il s'agit des abonnements sans fil fixe,21997.0
+2020,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Source CAMTEL il s'agit des abonnements sans fil fixe,36634.0
+2021,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Source CAMTEL il s'agit des abonnements sans fil fixe,556064.0
+2022,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Source CAMTEL il s'agit des abonnements sans fil fixe,555704.0
+2023,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,Source CAMTEL il s'agit des abonnements sans fil fixe,751.0
+2016,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Source CAMTEL il s'agit d'abonnements filaire dédiés,318807.0
+2017,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Source CAMTEL il s'agit d'abonnements filaire dédiés,335984.0
+2018,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Source CAMTEL il s'agit d'abonnements filaire dédiés,338216.0
+2019,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Source CAMTEL il s'agit d'abonnements filaire dédiés,326734.0
+2020,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Source CAMTEL il s'agit d'abonnements filaire dédiés,560419.0
+2021,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Source CAMTEL il s'agit d'abonnements filaire dédiés,31390.0
+2022,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Source CAMTEL il s'agit d'abonnements filaire dédiés,32494.0
+2023,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,Source CAMTEL il s'agit d'abonnements filaire dédiés,12771.0
+2017,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_GE10M,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL il s'agit d'abonnements filaire dédiés,27922.0
+2018,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_GE10M,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL il s'agit d'abonnements filaire dédiés,39610.0
+2019,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_GE10M,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL il s'agit d'abonnements filaire dédiés,52198.0
+2020,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_GE10M,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL il s'agit d'abonnements filaire dédiés,125526.0
+2021,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_GE10M,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL il s'agit d'abonnements filaire dédiés,13804.0
+2022,A,0,Agence de Régulation des Télécommunications,IT_NET_BBNDN,120,IS_GE10M,NUMBER,2025-03-24T00:00:00,2022,Source CAMTEL il s'agit d'abonnements filaire dédiés,14968.0
